@@ -1,16 +1,8 @@
-# myapp
+# MySeltCar 
 
-A new Flutter project.
+## WEB 
+<img width="407" height="800" alt="image" src="https://github.com/user-attachments/assets/d2a789a2-499c-4c34-8e4a-03a0df48ea76" />
 
-## Getting Started
+## MOVIL 
+<img width="362" height="681" alt="image" src="https://github.com/user-attachments/assets/92c7f3b9-97b2-4a8c-9887-53e0a24d2f64" />
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
